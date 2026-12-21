@@ -1,4 +1,4 @@
-# Tool Call Compactor
+# Tool Call Condom
 
 **Your agent pays for every tool schema on every request. This makes it pay for one description per batch instead, and fetch the schemas only when it needs them.**
 
