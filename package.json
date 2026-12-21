@@ -1,5 +1,5 @@
 {
-  "name": "tool-call-compactor",
+  "name": "tool-call-condom",
   "version": "0.1.0",
   "description": "MCP proxy that replaces hundreds of always-on tool schemas with a tiny index of curated groups, fetched only when the agent needs them.",
   "bin": {
